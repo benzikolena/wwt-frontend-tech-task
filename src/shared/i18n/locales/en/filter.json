@@ -1,1 +1,13 @@
-{}
+{
+	"pageTitle": "WinWinTravel frontend test task",
+	"openModal": "Open Modal",
+	"selectFilters": "Select filters:",
+	"apply": "Apply",
+	"confirmTitle": "Do you want to apply the new filters?",
+	"useOldFilter": "Use old filter",
+	"applyNewFilter": "Apply new filter",
+	"loading": "Loading filters…",
+	"loadError": "Could not load filters.",
+	"close": "Close",
+	"clearAll": "Clear all parameters"
+}
